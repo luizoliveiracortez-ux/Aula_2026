@@ -1,20 +1,5 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aulas fr programação</title>
-</head>
-<body>
-  <p> 'qualquer coisa ' </p>   
-</body>
-</html>
-<! DOCTYPE html>
-<html lang="pt-br">
-
- <head>
-<!DOCTYPE html>
-<html lang="pt-br">
 
 <head>
     <meta charset="UTF-8">
@@ -23,44 +8,56 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
-        div {
-            height: 100vh;
-            display: block;
-            align-items: center;
-            justify-content: center;
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
             text-align: center;
         }
-       
-        img {
-            width: 30%;
+
+        /* Estilo para empilhar e centralizar todas as imagens */
+        .galeria-vertical {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px; /* Espaçamento entre as imagens */
+            margin-bottom: 20px;
         }
 
-       
-    </style>
+        img {
+            max-width: 60%; /* Ajuste a largura conforme preferir */
+            height: auto;
+            display: block;
+        }
 
+        figure {
+            margin: 20px auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+    </style>
 </head>
 
 <body>
-    <img src="Gemini_Generated_Image_4wuz1u4wuz1u4wuz.png" alt="">
-    <img src="Gemini_Generated_Image_bel7ctbel7ctbel7.png" alt="">
-    <img src="Gemini_Generated_Image_lghz16lghz16lghz.png" alt="">
-    <img src="Gemini_Generated_Image_shd5u6shd5u6shd5.png" alt="">
-    <img src="Gemini_Generated_Image_upcx8gupcx8gupcx.png" alt="">
-    <img src="Gemini_Generated_Image_sb4toesb4toesb4t.png" alt="">
-    <h1><b><u> GAME DO SABER </u></b></h1>
+    <div class="galeria-vertical">
+        <img src="Gemini_Generated_Image_4wuz1u4wuz1u4wuz.png" alt="Imagem 1">
+        <img src="Gemini_Generated_Image_bel7ctbel7ctbel7.png" alt="Imagem 2">
+        <img src="Gemini_Generated_Image_lghz16lghz16lghz.png" alt="Imagem 3">
+        <img src="Gemini_Generated_Image_shd5u6shd5u6shd5.png" alt="Imagem 4">
+        <img src="Gemini_Generated_Image_upcx8gupcx8gupcx.png" alt="Imagem 5">
+        <img src="Gemini_Generated_Image_sb4toesb4toesb4t.png" alt="Imagem 6">
+    </div>
+
+    <h1><b><u>GAME DO SABER</u></b></h1>
     <p>NOSSA ESCOLA NOSSO COMPROMISSO</p>
-    <p style="text-align: center;"> <u>O QUE NÓS PODEMOS FAZER PARA TORNAR NOSSA ESCOLA AINDA MELHOR?</u></p>
+    <p><u>O QUE NÓS PODEMOS FAZER PARA TORNAR NOSSA ESCOLA AINDA MELHOR?</u></p>
    
     <figure>
-        <img src="ventilador.jpg">
+        <img src="ventilador.jpg" alt="Ventilador da escola">
         <figcaption><b>antes e depois - "ventilador"</b></figcaption>
     </figure>
 
-    <p style="text-align: center;"> O cuidade com o patrimônio da escola é responsabilidade <br>
-    de todos os estudantes e funcionários, os bens duráveis são importantes para o desenvolvimento <br>
-    dos estudantes e gera um ambiente melhor para todos os envolvidos.</p>
-
-
-
-</body>
-</html>
+    <p>
+        O cuidado com o patrimônio da escola é responsabilidade<br>
+        de todos
